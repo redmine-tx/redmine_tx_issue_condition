@@ -1,0 +1,39 @@
+<p>
+  <%= hidden_field_tag 'settings[disable_date_check]', '0' %>
+  <label for="settings_disable_date_check">
+    <%= check_box_tag 'settings[disable_date_check]', '1', (@settings['disable_date_check'].to_s == '1' || @settings['disable_date_check'] == true), id: 'settings_disable_date_check' %>
+    <%= l(:label_disable_date_check) %>
+  </label>
+  <br />
+  <em><%= l(:text_disable_date_check_hint) %></em>
+</p>
+
+<p>
+  <%= hidden_field_tag 'settings[disable_estimated_hours_check]', '0' %>
+  <label for="settings_disable_estimated_hours_check">
+    <%= check_box_tag 'settings[disable_estimated_hours_check]', '1', (@settings['disable_estimated_hours_check'].to_s == '1' || @settings['disable_estimated_hours_check'] == true), id: 'settings_disable_estimated_hours_check' %>
+    <%= l(:label_disable_estimated_hours_check) %>
+  </label>
+  <br />
+  <em><%= l(:text_disable_estimated_hours_check_hint) %></em>
+</p>
+
+<p>
+  <%= hidden_field_tag 'settings[disable_delayed_check]', '0' %>
+  <label for="settings_disable_delayed_check">
+    <%= check_box_tag 'settings[disable_delayed_check]', '1', (@settings['disable_delayed_check'].to_s == '1' || @settings['disable_delayed_check'] == true), id: 'settings_disable_delayed_check' %>
+    <%= l(:label_disable_delayed_check) %>
+  </label>
+  <br />
+  <em><%= l(:text_disable_delayed_check_hint) %></em>
+</p>
+
+<p>
+  <%= hidden_field_tag 'settings[disable_overwork_check]', '0' %>
+  <label for="settings_disable_overwork_check">
+    <%= check_box_tag 'settings[disable_overwork_check]', '1', (@settings['disable_overwork_check'].to_s == '1' || @settings['disable_overwork_check'] == true), id: 'settings_disable_overwork_check' %>
+    <%= l(:label_disable_overwork_check) %>
+  </label>
+  <br />
+  <em><%= l(:text_disable_overwork_check_hint) %></em>
+</p>

@@ -1,0 +1,10 @@
+ko:
+  field_health: "현황"
+  label_disable_date_check: "시작일/완료일 검증 비활성화"
+  text_disable_date_check_hint: "현황 점검시 시작일/완료일 검증을 건너뜁니다."
+  label_disable_estimated_hours_check: "추정시간 검증 비활성화"
+  text_disable_estimated_hours_check_hint: "현황 점검시 추정시간 검증을 건너뜁니다."
+  label_disable_delayed_check: "미완료 지연 검증 비활성화"
+  text_disable_delayed_check_hint: "현황 점검시 미완료 지연 검증을 건너뜁니다."
+  label_disable_overwork_check: "업무량 초과 검증 비활성화"
+  text_disable_overwork_check_hint: "현황 점검시 업무량 초과 검증을 건너뜁니다."

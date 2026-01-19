@@ -1,0 +1,20 @@
+<%= issue_fields_rows do |rows|
+    conditions = issue.conditions_array
+
+    status_ids = IssueStatus.in_progress_ids + IssueStatus.new_ids
+    non_issue_trackers_ids = Tracker.sidejob_trackers_ids + Tracker.exception_trackers_ids
+
+    condition = if conditions.present? && status_ids.include?( issue.status_id ) then
+                  display_conditions = conditions.length > 5 ? conditions.first(5) + ['...'] : conditions
+                  "<font color='red'>#{display_conditions.join('<br>')}</font>".html_safe
+                elsif issue.is_implemented? then
+                  "완료"
+                else
+                  "양호"
+                end
+
+#    unless condition.present? then
+#      condition = condition.gsub(/<a class='issue' href='\/issues\/(\d+)'>(.*?)<\/a>/, '<a href="/issues/\1" class="issue-link">\2</a>')
+#    end
+    rows.right '현황', condition
+  end %>

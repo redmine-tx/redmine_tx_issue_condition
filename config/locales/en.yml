@@ -1,0 +1,6 @@
+# English strings go here for Rails i18n
+en:
+  # my_label: "My label"
+  field_health: "Health"
+  label_disable_date_check: "Disable date validation"
+  text_disable_date_check_hint: "Skips date consistency checks when saving issues."
