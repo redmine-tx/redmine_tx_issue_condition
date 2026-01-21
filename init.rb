@@ -12,12 +12,13 @@ end
 Rails.application.config.after_initialize do
   require_dependency File.expand_path('../lib/tx_issue_condition_helper.rb', __FILE__)
   require_dependency File.expand_path('../lib/tx_issue_condition_patch.rb', __FILE__)
+  require_dependency File.expand_path('../lib/tx_issue_condition_query_patch.rb', __FILE__)
 
-    # IssueQuery에 커스텀 컬럼 추가
-    IssueQuery.available_columns += [
-      ScReportHelper::CustomQueryColumn.new(:condition,
-        :caption => :field_health,
-        :sortable => "condition"
-      )
-    ]
+  # IssueQuery에 커스텀 컬럼 추가
+  IssueQuery.available_columns += [
+    ScReportHelper::CustomQueryColumn.new(:condition,
+      :caption => :field_health,
+      :sortable => "condition"
+    )
+  ]
 end
